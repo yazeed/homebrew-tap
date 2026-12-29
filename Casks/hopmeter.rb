@@ -1,6 +1,6 @@
 cask "hopmeter" do
-  version "1.3.2"
-  sha256 "7993c0c28b8f932c86a97cfbd1b3d860b5f016ed47bdeb2f71b5286df085a814"
+  version "1.3.3"
+  sha256 "b7124ce12c3cecb42bb3a6469616b2e8327999f402357df18639abc55b22ddcd"
 
   url "https://download.hopmeter.com/Hopmeter-#{version}.dmg"
   name "Hopmeter"
